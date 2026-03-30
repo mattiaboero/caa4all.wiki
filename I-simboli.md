@@ -1,57 +1,48 @@
-# Come funziona
+# I simboli
  
-## Il flusso in breve
+## Il principio
  
-1. Apri [caa4all.org](https://caa4all.org) dal browser (desktop, tablet o smartphone)
-2. Carica la planimetria del tuo museo (JPEG o PNG, massimo 2 MB)
-3. Nella libreria a sinistra (o nel cassetto in basso su mobile), scegli un simbolo
-4. Tocca o clicca sulla mappa per posizionarlo
-5. Ripeti per tutti i simboli che servono
-6. Esporta come PNG o PDF (A4 / A3)
+Ogni simbolo rappresenta l'azione che il visitatore compie in quel punto del museo. Non la convenzione grafica a cui siamo abituati.
  
-Da lì decidi tu cosa farne: stamparlo, prestarlo ai visitatori, metterlo a disposizione online.
+Il bagno non è la sagoma uomo/donna. È le mani sotto l'acqua e il water. La biglietteria non è un generico sportello. È una mano che porge un biglietto attraverso una finestrella. Il percorso tattile non è un cartello. Sono piedi che seguono una striscia di punti in rilievo.
  
-## Posizionare i simboli
+Nella CAA, se devi prima decodificare il pittogramma hai già perso. Il simbolo deve essere capito al volo, da chiunque, senza leggere la didascalia.
  
-Seleziona un simbolo dalla libreria: il bordo diventa blu. Il cursore sulla mappa diventa una croce. Tocca il punto dove vuoi posizionare il simbolo.
+## Categorie
  
-Per spostare un simbolo già posizionato, trascinalo con il dito o con il mouse.
+I simboli sono organizzati in 5 categorie. Ogni categoria ha un colore e una forma diversa nell'indicatore della sidebar.
  
-Per eliminarlo, passa sopra con il mouse (compare una X rossa in alto a destra) oppure selezionalo con Tab e premi Canc.
+| Categoria | Colore | Forma | Codice colore |
+|-----------|--------|-------|---------------|
+| Orientamento | Blu | Cerchio | #0072B2 |
+| Servizi | Ambra | Quadrato | #E69F00 |
+| Contenuti | Azzurro | Triangolo | #56B4E9 |
+| Accessibilità | Verde | Rombo | #009E73 |
+| Sicurezza | Arancione | Esagono | #D55E00 |
  
-## Etichette
+## Palette Okabe-Ito
  
-Ogni simbolo posizionato può avere un'etichetta di testo. Quando passi sopra un simbolo, compare un pulsante blu "T" in alto a sinistra. Toccalo e scrivi il testo (es. "Bagno piano 1", "Ingresso gruppi"). L'etichetta compare sotto il simbolo sia nell'editor che nell'esportazione.
+I colori dei simboli e dell'interfaccia usano la palette Okabe-Ito, progettata dal professor Masataka Okabe e dal professor Kei Ito dell'Università di Tokyo per essere distinguibile dalle persone con le forme più comuni di daltonismo: protanopia, deuteranopia e tritanopia.
  
-## Griglia magnetica
+La doppia codifica colore + forma garantisce che le categorie restino identificabili anche senza percepire le differenze cromatiche.
  
-Il pulsante "Griglia" nella toolbar attiva una griglia visiva sulla mappa. Quando è attiva, i simboli si agganciano ai punti della griglia sia quando li posizioni che quando li trascini. La dimensione della griglia si regola da 20 a 80 pixel.
+## Lista simboli per categoria
  
-## Dimensione dei simboli
+### Orientamento
+Ingresso, Uscita, Inizio percorso, Fine percorso, Scale, Ascensore, Tu sei qui
  
-Lo slider "Dimensione" nella sidebar regola quanto saranno grandi i prossimi simboli posizionati. I simboli già sulla mappa mantengono la dimensione con cui sono stati posizionati.
+### Servizi
+Biglietteria, Bagno, Bar, Guardaroba, Bookshop, Fontanella, Gel igienizzante, Infermeria, Area sosta
  
-## Annulla
+### Contenuti
+Oggetto esposto, Audio racconto, Video proiezione, Testo, Aula didattica, Visita guidata, Toccare consentito, Non toccare, Foto consentite, Foto vietate
  
-Il pulsante "Annulla" nell'header (o Ctrl+Z / Cmd+Z da tastiera) torna indietro di un'azione. Funziona per posizionamenti, spostamenti e cancellazioni. Si possono annullare fino a 50 azioni.
+### Accessibilità
+Accessibilità motoria, Percorso tattile, Mappa tattile, Audio guida, LIS, CAA, Rampa, Cane guida, Bagno accessibile
  
-## Esportazione
+### Sicurezza
+Uscita emergenza, Punto di raccolta, Estintore, Defibrillatore
  
-Il menu "Esporta" nell'header offre tre opzioni:
+## File sorgente
  
-- **PNG** — immagine alla risoluzione originale della mappa caricata. Adatta alla stampa domestica e alla distribuzione digitale.
-- **PDF A4** — la mappa viene adattata a un foglio A4 con margini, centrata. Pronto per la tipografia.
-- **PDF A3** — come sopra, formato A3.
- 
-I PDF vengono generati direttamente nel browser senza librerie esterne.
- 
-## Lingue
- 
-L'interfaccia è disponibile in italiano, inglese, francese, spagnolo e tedesco. Il selettore lingua è nell'header (icona globo). I simboli sono visivi e non cambiano con la lingua.
- 
-## Limiti
- 
-- File mappa: massimo 2 MB, solo JPEG e PNG
-- Dimensione mappa: massimo 10.000 × 10.000 pixel
-- Simboli posizionabili: massimo 200 per mappa
-- Esportazione: le mappe con più di circa 16 milioni di pixel totali (es. 4096×4096) potrebbero non esportarsi su Safari mobile
+I simboli sono disponibili come file SVG vettoriali, scaricabili gratuitamente dal sito. Possono essere modificati, adattati e ridistribuiti senza vincoli.

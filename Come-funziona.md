@@ -1,4 +1,6 @@
-**Il flusso in breve**
+# Come funziona
+ 
+## Il flusso in breve
  
 1. Apri [caa4all.org](https://caa4all.org) dal browser (desktop, tablet o smartphone)
 2. Carica la planimetria del tuo museo (JPEG o PNG, massimo 2 MB)
@@ -9,7 +11,7 @@
  
 Da lì decidi tu cosa farne: stamparlo, prestarlo ai visitatori, metterlo a disposizione online.
  
-**Posizionare i simboli**
+## Posizionare i simboli
  
 Seleziona un simbolo dalla libreria: il bordo diventa blu. Il cursore sulla mappa diventa una croce. Tocca il punto dove vuoi posizionare il simbolo.
  
@@ -17,23 +19,23 @@ Per spostare un simbolo già posizionato, trascinalo con il dito o con il mouse.
  
 Per eliminarlo, passa sopra con il mouse (compare una X rossa in alto a destra) oppure selezionalo con Tab e premi Canc.
  
-**Etichette**
+## Etichette
  
 Ogni simbolo posizionato può avere un'etichetta di testo. Quando passi sopra un simbolo, compare un pulsante blu "T" in alto a sinistra. Toccalo e scrivi il testo (es. "Bagno piano 1", "Ingresso gruppi"). L'etichetta compare sotto il simbolo sia nell'editor che nell'esportazione.
  
-**Griglia magnetica**
+## Griglia magnetica
  
 Il pulsante "Griglia" nella toolbar attiva una griglia visiva sulla mappa. Quando è attiva, i simboli si agganciano ai punti della griglia sia quando li posizioni che quando li trascini. La dimensione della griglia si regola da 20 a 80 pixel.
  
-**Dimensione dei simboli**
+## Dimensione dei simboli
  
 Lo slider "Dimensione" nella sidebar regola quanto saranno grandi i prossimi simboli posizionati. I simboli già sulla mappa mantengono la dimensione con cui sono stati posizionati.
  
-**Annulla**
+## Annulla
  
 Il pulsante "Annulla" nell'header (o Ctrl+Z / Cmd+Z da tastiera) torna indietro di un'azione. Funziona per posizionamenti, spostamenti e cancellazioni. Si possono annullare fino a 50 azioni.
  
-**Esportazione**
+## Esportazione
  
 Il menu "Esporta" nell'header offre tre opzioni:
  
@@ -43,11 +45,11 @@ Il menu "Esporta" nell'header offre tre opzioni:
  
 I PDF vengono generati direttamente nel browser senza librerie esterne.
  
-**Lingue**
+## Lingue
  
 L'interfaccia è disponibile in italiano, inglese, francese, spagnolo e tedesco. Il selettore lingua è nell'header (icona globo). I simboli sono visivi e non cambiano con la lingua.
  
-**Limiti**
+## Limiti
  
 - File mappa: massimo 2 MB, solo JPEG e PNG
 - Dimensione mappa: massimo 10.000 × 10.000 pixel

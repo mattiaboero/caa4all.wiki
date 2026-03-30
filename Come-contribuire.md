@@ -1,3 +1,5 @@
+# Come contribuire
+ 
 CAA4all è un progetto aperto. Se lavori nell'accessibilità museale, nella CAA, o se usi l'app e hai suggerimenti, ci sono diversi modi per contribuire.
  
 ## Proporre un nuovo simbolo
